@@ -50,11 +50,3 @@ An assistive vision system that captures real-time video from a wearable camera 
    - `--no-display` — run headless without an OpenCV preview window.
 
    Press `q` in the preview window (or `Ctrl+C` in the terminal) to shut down cleanly.
-
-## Credits
-
-Submitted to APJ Abdul Kalam Technological University (Department of ECE, St. Thomas College of Engineering & Technology, Chengannur, March 2026):
-- **Ben John Mathew** (`STC22EC010`)
-- **Issac Jose** (`STC22EC012`)
-- **Rohan Mathew Varghese** (`STC22EC027`)
-- **Guide:** Asst. Prof. Anuja R Mathew

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Model weights (downloaded automatically by Ultralytics / EasyOCR)
+*.pt
+*.pth
+*.onnx
+models/
+
+# Runtime logs and local face images
+ocr_output_log.txt
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
